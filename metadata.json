@@ -1,0 +1,5 @@
+{
+  "name": "Spring Boot Docker TP",
+  "description": "Solution pour le TP de conteneurisation d'une application Spring Boot avec MySQL via Docker et Docker Compose.",
+  "requestFramePermissions": []
+}
